@@ -1,0 +1,19 @@
+{
+  "name": "government-tender-scraper",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Government Tender Scraper (procurement portals + document downloader)",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "apify": "^3.4.2",
+    "crawlee": "^3.13.8",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "author": "It's not you it's me",
+  "license": "ISC"
+}

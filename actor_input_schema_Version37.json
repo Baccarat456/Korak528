@@ -1,0 +1,63 @@
+{
+  "title": "Input schema of the Government Tender Scraper",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Start URLs",
+      "type": "array",
+      "description": "Seed URLs (procurement portals, tender RSS feeds, agency procurement pages).",
+      "editor": "requestListSources",
+      "prefill": [
+        { "url": "https://www.example-gov-procurements.gov/opportunities" }
+      ]
+    },
+    "keywords": {
+      "title": "Keywords / Filters",
+      "type": "array",
+      "description": "Optional keywords to prioritize/flag (e.g., construction, IT, consultancy).",
+      "prefill": ["construction", "IT", "consulting"]
+    },
+    "country": {
+      "title": "Country / Jurisdiction (optional)",
+      "type": "string",
+      "description": "Optional country or region filter to limit crawling."
+    },
+    "dateFrom": {
+      "title": "Published from (YYYY-MM-DD)",
+      "type": "string",
+      "description": "Only include tenders published on or after this date (optional)."
+    },
+    "dateTo": {
+      "title": "Published to (YYYY-MM-DD)",
+      "type": "string",
+      "description": "Only include tenders published on or before this date (optional)."
+    },
+    "maxRequestsPerCrawl": {
+      "title": "Max Requests per Crawl",
+      "type": "integer",
+      "default": 1000
+    },
+    "useBrowser": {
+      "title": "Use Playwright (for JS-heavy portals)",
+      "type": "boolean",
+      "default": false
+    },
+    "downloadDocuments": {
+      "title": "Download linked documents (PDF)",
+      "type": "boolean",
+      "description": "If true, PDF/attachment links will be downloaded and stored in Key-Value store.",
+      "default": true
+    },
+    "followInternalOnly": {
+      "title": "Follow internal links only",
+      "type": "boolean",
+      "default": true
+    },
+    "concurrency": {
+      "title": "Concurrency",
+      "type": "integer",
+      "default": 10
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "tender_id",
+          "title",
+          "agency",
+          "published_at",
+          "closing_at",
+          "estimated_value",
+          "currency",
+          "procurement_method",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "tender_id": { "label": "Tender ID", "format": "text" },
+          "title": { "label": "Title", "format": "text" },
+          "agency": { "label": "Agency", "format": "text" },
+          "published_at": { "label": "Published at", "format": "text" },
+          "closing_at": { "label": "Closing at", "format": "text" },
+          "estimated_value": { "label": "Estimated value", "format": "text" },
+          "currency": { "label": "Currency", "format": "text" },
+          "procurement_method": { "label": "Method", "format": "text" },
+          "url": { "label": "Source URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

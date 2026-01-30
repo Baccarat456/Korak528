@@ -1,0 +1,19 @@
+{
+  "actorKeyValueStoreSchemaVersion": 1,
+  "title": "Key-Value store layout",
+  "description": "Store raw HTML, extracted JSON, and downloaded documents.",
+  "collections": {
+    "pages": {
+      "title": "Pages",
+      "description": "Raw extraction objects keyed by pages/<encoded-url>",
+      "keyPrefix": "pages/",
+      "contentTypes": ["application/json"]
+    },
+    "documents": {
+      "title": "Documents",
+      "description": "Downloaded documents such as PDFs keyed by documents/<encoded-filename-or-id>",
+      "keyPrefix": "documents/",
+      "contentTypes": ["application/pdf", "application/octet-stream"]
+    }
+  }
+}
